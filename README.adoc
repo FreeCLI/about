@@ -1,5 +1,6 @@
 ifndef::env-github[:icons: font]
-:toc: preamble
+:toc: macro
+:toc-title:
 :toclevels: 2
 :sectanchors:
 
@@ -38,6 +39,15 @@ Orient yourself: OS/distro, shell, and how to look around — Cosmopolitan APE u
 link:https://github.com/openshellorg/about/issues[Report Bug] ·
 link:https://github.com/openshellorg/about/issues[Request Feature]
 endif::[]
+
+++++
+<details>
+<summary>Table of Contents</summary>
+++++
+toc::[]
+++++
+</details>
+++++
 
 == About The Project
 
