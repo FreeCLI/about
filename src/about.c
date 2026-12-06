@@ -4,7 +4,7 @@
  * Build native:  make
  * Build APE:     make ape   (needs cosmocc; see README)
  *
- * License: MIT — Open Shell Organization
+ * License: MIT — FreeCLI
  */
 
 #define _POSIX_C_SOURCE 200809L
