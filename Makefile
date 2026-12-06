@@ -25,7 +25,7 @@ ape-toolchain:
 	@if [ ! -x "$(COSMOCC_DIR)/bin/$(COSMOCC)" ]; then \
 		echo "Downloading cosmocc toolchain…"; \
 		mkdir -p "$(COSMOCC_DIR)"; \
-		curl -fsSL -o /tmp/cosmocc.zip https://cosmo.zip/pub/cosmocc/cosmocc.zip; \
+		curl -fsSL --retry 5 --retry-delay 5 --retry-all-errors -o /tmp/cosmocc.zip https://cosmo.zip/pub/cosmocc/cosmocc.zip; \
 		unzip -qo /tmp/cosmocc.zip -d "$(COSMOCC_DIR)"; \
 		rm -f /tmp/cosmocc.zip; \
 	fi

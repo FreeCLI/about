@@ -11,6 +11,10 @@ For longer narratives, see link:changelog-details/[changelog-details/] (when pre
 
 * Renamed for FreeCLI: OpenShellOrg is now FreeCLI (freecli.org) and open-shell is now Plus Shell (`plush`); links point to github.com/FreeCLI and docs.freecli.org.
 
+=== Cosmocc download
+
+* Retry the cosmocc zip download so one connection timeout does not fail the APE build.
+
 == 2026-11-15
 
 === README contents list
