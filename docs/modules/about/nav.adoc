@@ -3,3 +3,4 @@
 * xref:nushell.adoc[Nushell]
 * xref:build.adoc[Building]
 * xref:related.adoc[Related Tools]
+* xref:changelog.adoc[Changelog]

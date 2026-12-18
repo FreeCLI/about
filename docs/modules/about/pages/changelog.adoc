@@ -1,0 +1,56 @@
+= about Changelog
+:navtitle: Changelog
+:toclevels: 3
+
+All notable changes to `about` are documented here.
+
+== 2026-12-05
+
+=== Renamed for FreeCLI
+
+* Renamed for FreeCLI: OpenShellOrg is now FreeCLI (freecli.org) and open-shell is now Plus Shell (`plush`); links point to github.com/FreeCLI and docs.freecli.org.
+
+=== Cosmocc download
+
+* Retry the cosmocc zip download so one connection timeout does not fail the APE build.
+
+== 2026-11-15
+
+=== README contents list
+
+* The README contents list now sits under the header inside the expander.
+* Detail: xref:changelog-details/2026-11-15 - readme-contents-list.adoc[README contents list].
+
+== 2026-09-30
+
+=== Docs hub byline
+
+* Corrected `about` overview page-context authorship (Ryan Johnson / AMDphreak; GitHub links for original author and byline).
+
+== 2026-09-29
+
+=== Shared tools Antora component
+
+* Registered under shared `tools` component (`about` module); rewrote overview lede for machine-orientation CLI.
+* Opened overview with `` `about` `` as a CLI command in loose prose (Nushell-optional behavior unchanged); H1 and nav show `` `about` `` CLI.
+
+== 2026-07-25
+
+=== Command orientation cards
+
+* Added `about <cmd>` orientation cards and tip crosslinks to help/info/man.
+* Detail: xref:changelog-details/2026-07-25 - command orientation cards.adoc[Command orientation cards].
+
+== 2026-07-24
+
+=== Nushell-aware output
+
+* Added Nu tip sheet, classic-shell nudge, and `--format nuon`.
+* Detail: xref:changelog-details/2026-07-24 - nushell-aware output.adoc[Nushell-aware output].
+
+== 2026-07-23
+
+=== Initial about CLI
+
+* Initial `about` CLI: native + Cosmopolitan APE builds and CI release pipeline.
+* Detail: xref:changelog-details/2026-07-23 - initial about cli.adoc[Initial `about` CLI].
